@@ -1,0 +1,5 @@
+{
+  "name": "VoxCalc: Smart Voice Calculator",
+  "description": "A Neo-Brutalist voice-enabled calculator for deterministic arithmetic and algebraic solving using BODMAS rules.",
+  "requestFramePermissions": ["microphone"]
+}
